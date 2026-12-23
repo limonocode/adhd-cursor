@@ -2,7 +2,13 @@
 
 在大屏幕上找不到鼠标指针，或阅读长文时容易串行？Adhd Cursor 在 macOS 菜单栏提供指针光环、阅读高亮条和十种鼠标轨迹。
 
+<a href="https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg"><img src="assets/download-zh-Hans.png" width="163" height="50" alt="下载 Mac 版"></a>
+
+[DMG 1.4.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg) · macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg.sha256)
+
 [English](README.md) · **简体中文** · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md)
+
+打开 DMG，将 Adhd Cursor 拖入“应用程序”文件夹。应用采用本地签名，未经 Apple 公证。
 
 ## 如何在 PDF 中标记正在阅读的一行？
 
@@ -19,7 +25,3 @@
 ## 语言和系统要求
 
 打开 ✨ → **设置…**，在地球图标菜单中选择语言，立即生效。支持搭载 Apple 芯片或 Intel 处理器的 Mac，需使用 macOS 13 或更高版本。应用不保存指针位置或点击记录。
-
----
-
-此仓库只提供产品指南，不提供公开安装包。

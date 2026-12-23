@@ -2,7 +2,13 @@
 
 Adhd Cursor помогает найти указатель на большом экране и отметить строку в длинном документе. Через строку меню macOS можно выбрать кольцо, полосу для чтения или один из десяти следов курсора.
 
+<a href="https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg"><img src="assets/download-ru.png" width="210" height="50" alt="Скачать для Mac"></a>
+
+[DMG 1.4.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg) · macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg.sha256)
+
 [English](README.md) · [简体中文](README.zh-Hans.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · **Русский**
+
+Откройте DMG и перетащите Adhd Cursor в «Программы». Подпись локальная, без нотариализации Apple.
 
 ## Как не потерять строку в PDF?
 
@@ -19,7 +25,3 @@ Adhd Cursor помогает найти указатель на большом �
 ## Язык и совместимость
 
 Откройте ✨ → **Настройки…** и выберите язык в меню с глобусом. Интерфейс обновится сразу. Поддерживаются Mac с Apple silicon и Intel под управлением macOS 13 и новее. Приложение не сохраняет координаты указателя и историю кликов.
-
----
-
-В этом репозитории опубликованы только инструкции. Установщик в открытом доступе не размещён.

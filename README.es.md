@@ -2,7 +2,13 @@
 
 Adhd Cursor permite localizar el ratón en una pantalla grande y marcar una línea al leer. Desde la barra de menús de macOS puedes elegir un aro, una franja de lectura o una de diez estelas.
 
+<a href="https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg"><img src="assets/download-es.png" width="230" height="50" alt="Descargar para Mac"></a>
+
+[DMG 1.4.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg) · macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg.sha256)
+
 [English](README.md) · [简体中文](README.zh-Hans.md) · [हिन्दी](README.hi.md) · **Español** · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md)
+
+Abre el DMG y arrastra Adhd Cursor a Aplicaciones. La aplicación tiene firma ad hoc y no está notarizada por Apple.
 
 ## ¿Cómo seguir una línea en un PDF?
 
@@ -19,7 +25,3 @@ Pulsa **Pausar** para ocultar todos los efectos. Para leer con una luz constante
 ## Idioma y compatibilidad
 
 Abre ✨ → **Ajustes…** y elige un idioma en el menú del globo. El cambio es inmediato. Se necesita macOS 13 o posterior en un Mac con chip de Apple o Intel. La aplicación no guarda posiciones del puntero ni un historial de clics.
-
----
-
-Este repositorio solo contiene guías del producto. No ofrece un instalador público.
