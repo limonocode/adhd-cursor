@@ -1,14 +1,14 @@
 # Adhd Cursor para Mac — destaque do ponteiro e régua de leitura
 
-Com o Adhd Cursor, você pode localizar o ponteiro em uma tela grande e marcar uma linha de texto. Na barra de menus do macOS, escolha um anel, uma faixa de leitura ou um dos dez rastros do mouse.
+O Adhd Cursor destaca o ponteiro do mouse e a linha de leitura no Mac. Clique em ✨ na barra de menus para acessar os quatro modos em um só painel. Mova o mouse ou clique na prévia ao vivo e use os controles deslizantes para ajustar os efeitos.
 
-<a href="https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg"><img src="assets/download-pt.png" width="197" height="50" alt="Baixar para Mac"></a>
+**[↓ Baixar para Mac · DMG 1.5.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg)**
 
-[DMG 1.4.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg) · macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg.sha256)
+macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg.sha256)
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · **Português** · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md)
 
-Abra o DMG e arraste o Adhd Cursor para Aplicativos. O app tem assinatura ad hoc e não foi notarizado pela Apple.
+Encerre a versão anterior antes de atualizar. Abra o DMG e arraste o Adhd Cursor para Aplicativos. O app tem assinatura ad hoc e não foi notarizado pela Apple.
 
 ## Como acompanhar uma linha em um PDF?
 
@@ -20,8 +20,8 @@ Em **Retorno**, o primeiro movimento após dois segundos de pausa exibe um anel 
 
 ## Como reduzir as animações?
 
-Escolha **Pausar** para ocultar os efeitos. Para ler com brilho constante, desligue o brilho adaptativo e selecione **Desativado** na resposta ao clique.
+Clique com o botão direito em ✨ ou clique com a tecla Control pressionada. Repita o gesto para restaurar o modo anterior. Também é possível escolher **Desativar tudo** no painel. A pausa permanece após reiniciar o app.
 
 ## Idioma e compatibilidade
 
-Abra ✨ → **Ajustes…** e selecione um idioma no menu do globo. A mudança é imediata. Requer macOS 13 ou posterior em um Mac com chip da Apple ou Intel. O app não salva as posições do ponteiro nem o histórico de cliques.
+Escolha o idioma no menu do globo na parte inferior do painel. A mudança é imediata. Requer macOS 13 ou posterior em um Mac com chip da Apple ou Intel. O app não salva as posições do ponteiro nem o histórico de cliques.

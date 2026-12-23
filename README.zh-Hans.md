@@ -1,14 +1,14 @@
 # Adhd Cursor 适用于 Mac 的鼠标指针高亮工具和阅读标尺
 
-在大屏幕上找不到鼠标指针，或阅读长文时容易串行？Adhd Cursor 在 macOS 菜单栏提供指针光环、阅读高亮条和十种鼠标轨迹。
+Adhd Cursor 可在 Mac 上高亮鼠标指针和正在阅读的文字行。点击菜单栏中的 ✨，即可在同一面板内切换四种模式。在实时预览区移动或点击鼠标，直接拖动滑块调整效果。
 
-<a href="https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg"><img src="assets/download-zh-Hans.png" width="163" height="50" alt="下载 Mac 版"></a>
+**[↓ 下载 Mac 版 · DMG 1.5.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg)**
 
-[DMG 1.4.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg) · macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg.sha256)
+macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg.sha256)
 
 [English](README.md) · **简体中文** · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md)
 
-打开 DMG，将 Adhd Cursor 拖入“应用程序”文件夹。应用采用本地签名，未经 Apple 公证。
+更新前请先退出旧版本。 打开 DMG，将 Adhd Cursor 拖入“应用程序”文件夹。应用采用本地签名，未经 Apple 公证。
 
 ## 如何在 PDF 中标记正在阅读的一行？
 
@@ -20,8 +20,8 @@
 
 ## 如何减少动画？
 
-在菜单栏选择 **暂停** 可隐藏所有效果。阅读时也可以关闭自适应亮度，将点击反馈设为 **关闭**。
+右键点击 ✨ 或按住 Control 键点击，即可暂停所有效果。再次操作可恢复之前的设置。也可以在面板中选择 **关闭所有效果**。重新启动后仍会保持暂停。
 
 ## 语言和系统要求
 
-打开 ✨ → **设置…**，在地球图标菜单中选择语言，立即生效。支持搭载 Apple 芯片或 Intel 处理器的 Mac，需使用 macOS 13 或更高版本。应用不保存指针位置或点击记录。
+在面板底部的地球图标菜单中选择语言，立即生效。支持搭载 Apple 芯片或 Intel 处理器的 Mac，需使用 macOS 13 或更高版本。应用不保存指针位置或点击记录。

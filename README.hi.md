@@ -1,14 +1,14 @@
 # Adhd Cursor — Mac के लिए माउस पॉइंटर हाइलाइटर और रीडिंग रूलर
 
-बड़ी स्क्रीन पर माउस पॉइंटर ढूँढने या लंबा दस्तावेज़ पढ़ते समय अपनी पंक्ति पहचानने के लिए Adhd Cursor का उपयोग करें। macOS के मेनू बार से गोला, रंगीन पट्टी या दस तरह की लकीरों में से एक चुनें।
+Adhd Cursor आपके Mac पर माउस पॉइंटर और पढ़ी जा रही पंक्ति को हाइलाइट करता है। मेनू बार में ✨ पर क्लिक करके चारों मोड एक ही पैनल में खोलें। लाइव प्रीव्यू में माउस चलाकर या क्लिक करके देखें और स्लाइडर से प्रभाव बदलें।
 
-<a href="https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg"><img src="assets/download-hi.png" width="242" height="50" alt="Mac के लिए डाउनलोड करें"></a>
+**[↓ Mac के लिए डाउनलोड करें · DMG 1.5.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg)**
 
-[DMG 1.4.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg) · macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg.sha256)
+macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg.sha256)
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · **हिन्दी** · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md)
 
-DMG खोलें और Adhd Cursor को Applications फ़ोल्डर में खींचें। ऐप पर स्थानीय हस्ताक्षर हैं। Apple ने इसे नोटराइज़ नहीं किया है।
+अपडेट से पहले पुराना संस्करण बंद करें। DMG खोलें और Adhd Cursor को Applications फ़ोल्डर में खींचें। ऐप पर स्थानीय हस्ताक्षर हैं। Apple ने इसे नोटराइज़ नहीं किया है।
 
 ## PDF पढ़ते समय पंक्ति कैसे पहचानें?
 
@@ -20,8 +20,8 @@ DMG खोलें और Adhd Cursor को Applications फ़ोल्डर
 
 ## एनिमेशन कैसे कम करें?
 
-सभी प्रभाव छिपाने के लिए **रोकें** चुनें। पढ़ते समय चमक अपने आप बदलने का विकल्प बंद करें और क्लिक के संकेत को **बंद** करें।
+✨ पर राइट-क्लिक करें या Control दबाकर क्लिक करें। पिछला मोड वापस लाने के लिए यही क्रिया दोहराएँ। पैनल में **सभी प्रभाव बंद करें** भी चुन सकते हैं। ऐप दोबारा खोलने पर भी प्रभाव बंद रहते हैं।
 
 ## भाषा और सिस्टम की ज़रूरतें
 
-✨ → **सेटिंग्स…** में ग्लोब वाले मेनू से भाषा चुनें। बदलाव तुरंत दिखता है। Apple silicon या Intel वाले Mac पर macOS 13 या नया संस्करण चाहिए। ऐप पॉइंटर की स्थिति या क्लिक का इतिहास नहीं रखता।
+पैनल के नीचे ग्लोब वाले मेनू से भाषा चुनें। बदलाव तुरंत दिखता है। Apple silicon या Intel वाले Mac पर macOS 13 या नया संस्करण चाहिए। ऐप पॉइंटर की स्थिति या क्लिक का इतिहास नहीं रखता।

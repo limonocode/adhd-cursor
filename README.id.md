@@ -1,14 +1,14 @@
 # Adhd Cursor untuk Mac — penyorot penunjuk mouse dan panduan membaca
 
-Gunakan Adhd Cursor untuk menemukan penunjuk mouse di layar besar atau menandai baris saat membaca. Dari bar menu macOS, pilih lingkaran, pita baca, atau satu dari sepuluh jejak penunjuk.
+Adhd Cursor menyorot penunjuk mouse dan baris yang sedang dibaca di Mac. Klik ✨ di bar menu untuk membuka empat mode dalam satu panel. Gerakkan mouse atau klik di area pratinjau langsung, lalu sesuaikan efek dengan penggeser.
 
-<a href="https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg"><img src="assets/download-id.png" width="211" height="50" alt="Unduh untuk Mac"></a>
+**[↓ Unduh untuk Mac · DMG 1.5.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg)**
 
-[DMG 1.4.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg) · macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg.sha256)
+macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg.sha256)
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · **Bahasa Indonesia** · [اردو](README.ur.md) · [Русский](README.ru.md)
 
-Buka DMG dan seret Adhd Cursor ke folder Aplikasi. Aplikasi ini ditandatangani secara lokal dan belum dinotarisasi oleh Apple.
+Tutup versi lama sebelum memperbarui aplikasi. Buka DMG dan seret Adhd Cursor ke folder Aplikasi. Aplikasi ini ditandatangani secara lokal dan belum dinotarisasi oleh Apple.
 
 ## Bagaimana cara mengikuti baris di PDF?
 
@@ -20,8 +20,8 @@ Dalam mode **Kembali**, lingkaran muncul selama 0,7 detik saat mouse bergerak la
 
 ## Bagaimana cara mengurangi animasi?
 
-Pilih **Jeda** untuk menyembunyikan semua efek. Untuk membaca dengan kecerahan tetap, matikan kecerahan adaptif dan pilih **Nonaktif** pada respons klik.
+Klik kanan ✨ atau tahan Control sambil mengekliknya untuk menjeda semua efek. Ulangi untuk memulihkan mode sebelumnya. Anda juga dapat memilih **Matikan semua efek** di panel. Jeda tetap berlaku saat aplikasi dibuka kembali.
 
 ## Bahasa dan kompatibilitas
 
-Buka ✨ → **Pengaturan…** dan pilih bahasa di menu bergambar bola dunia. Bahasa langsung berubah. Aplikasi memerlukan macOS 13 atau lebih baru pada Mac dengan Apple silicon atau Intel. Posisi penunjuk dan riwayat klik tidak disimpan.
+Pilih bahasa di menu bergambar bola dunia di bagian bawah panel. Bahasa langsung berubah. Aplikasi memerlukan macOS 13 atau lebih baru pada Mac dengan Apple silicon atau Intel. Posisi penunjuk dan riwayat klik tidak disimpan.

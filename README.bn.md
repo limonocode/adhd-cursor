@@ -1,14 +1,14 @@
 # Adhd Cursor — Mac-এ মাউস পয়েন্টার হাইলাইট ও পড়ার গাইড
 
-বড় পর্দায় মাউস পয়েন্টার খুঁজে পেতে বা দীর্ঘ লেখার লাইন ধরে পড়তে Adhd Cursor ব্যবহার করুন। macOS মেনু বার থেকে বৃত্ত, পড়ার পটি বা দশ ধরনের রেশের একটি বেছে নিন।
+Adhd Cursor আপনার Mac-এ মাউস পয়েন্টার ও পড়ার লাইন হাইলাইট করে। মেনু বারে ✨ ক্লিক করলে চারটি মোড একই প্যানেলে পাবেন। লাইভ প্রিভিউতে মাউস নাড়ুন বা ক্লিক করুন এবং স্লাইডার দিয়ে ইফেক্ট বদলান।
 
-<a href="https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg"><img src="assets/download-bn.png" width="291" height="50" alt="Mac-এর জন্য ডাউনলোড করুন"></a>
+**[↓ Mac-এর জন্য ডাউনলোড করুন · DMG 1.5.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg)**
 
-[DMG 1.4.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg) · macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg.sha256)
+macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg.sha256)
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · **বাংলা** · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md)
 
-DMG খুলে Adhd Cursor অ্যাপটি Applications ফোল্ডারে টেনে নিন। অ্যাপটি স্থানীয়ভাবে স্বাক্ষরিত। Apple এটি নোটারাইজ করেনি।
+আপডেটের আগে পুরোনো সংস্করণ বন্ধ করুন। DMG খুলে Adhd Cursor অ্যাপটি Applications ফোল্ডারে টেনে নিন। অ্যাপটি স্থানীয়ভাবে স্বাক্ষরিত। Apple এটি নোটারাইজ করেনি।
 
 ## PDF পড়ার সময় একই লাইন কীভাবে ধরে রাখব?
 
@@ -20,8 +20,8 @@ DMG খুলে Adhd Cursor অ্যাপটি Applications ফোল্ড�
 
 ## অ্যানিমেশন কীভাবে কমাব?
 
-সব ইফেক্ট লুকাতে **বিরতি** বেছে নিন। পড়ার সময় উজ্জ্বলতা স্থির রাখতে স্বয়ংক্রিয় উজ্জ্বলতা বন্ধ করুন এবং ক্লিকের সংকেতের জন্য **বন্ধ** বেছে নিন।
+✨-এ ডান ক্লিক করুন অথবা Control চেপে ক্লিক করুন। আগের মোডে ফিরতে একই কাজ আবার করুন। প্যানেল থেকে **সব ইফেক্ট বন্ধ করুন** বেছে নিতে পারেন। অ্যাপ আবার খুললেও ইফেক্ট বন্ধ থাকে।
 
 ## ভাষা ও সামঞ্জস্য
 
-✨ → **সেটিংস…** থেকে গ্লোব মেনুতে ভাষা বেছে নিন। সঙ্গে সঙ্গে ভাষা বদলাবে। Apple silicon বা Intel-এর Mac-এ macOS 13 বা তার পরের সংস্করণ প্রয়োজন। অ্যাপ পয়েন্টারের অবস্থান বা ক্লিকের ইতিহাস সংরক্ষণ করে না।
+প্যানেলের নিচে গ্লোব মেনু থেকে ভাষা বেছে নিন। সঙ্গে সঙ্গে ভাষা বদলাবে। Apple silicon বা Intel-এর Mac-এ macOS 13 বা তার পরের সংস্করণ প্রয়োজন। অ্যাপ পয়েন্টারের অবস্থান বা ক্লিকের ইতিহাস সংরক্ষণ করে না।

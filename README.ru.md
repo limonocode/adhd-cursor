@@ -1,14 +1,14 @@
 # Adhd Cursor для Mac — подсветка курсора мыши и линейка для чтения
 
-Adhd Cursor помогает найти указатель на большом экране и отметить строку в длинном документе. Через строку меню macOS можно выбрать кольцо, полосу для чтения или один из десяти следов курсора.
+Adhd Cursor подсвечивает указатель мыши и строку при чтении на Mac. Нажмите ✨ в строке меню. Все четыре режима собраны на одной панели. Подвигайте мышью или щёлкните в области предпросмотра и настройте эффект ползунками прямо здесь.
 
-<a href="https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg"><img src="assets/download-ru.png" width="210" height="50" alt="Скачать для Mac"></a>
+**[↓ Скачать для Mac · DMG 1.5.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg)**
 
-[DMG 1.4.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg) · macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg.sha256)
+macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg.sha256)
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · **Русский**
 
-Откройте DMG и перетащите Adhd Cursor в «Программы». Подпись локальная, без нотариализации Apple.
+Перед обновлением закройте предыдущую версию. Откройте DMG и перетащите Adhd Cursor в «Программы». Подпись локальная, без нотариализации Apple.
 
 ## Как не потерять строку в PDF?
 
@@ -20,8 +20,8 @@ Adhd Cursor помогает найти указатель на большом �
 
 ## Как уменьшить движение на экране?
 
-Пункт **Пауза** скрывает все эффекты. Чтобы читать с постоянной подсветкой, отключите адаптивную яркость и выберите **Выключено** для отклика на клик.
+Нажмите ✨ правой кнопкой мыши или с зажатой клавишей Control. Повторите, чтобы вернуть прежний режим. В самой панели есть кнопка **Отключить всё**. Пауза сохраняется после перезапуска.
 
 ## Язык и совместимость
 
-Откройте ✨ → **Настройки…** и выберите язык в меню с глобусом. Интерфейс обновится сразу. Поддерживаются Mac с Apple silicon и Intel под управлением macOS 13 и новее. Приложение не сохраняет координаты указателя и историю кликов.
+Выберите язык в меню с глобусом внизу панели. Интерфейс обновится сразу. Поддерживаются Mac с Apple silicon и Intel под управлением macOS 13 и новее. Координаты указателя и история кликов не сохраняются.

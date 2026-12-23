@@ -1,14 +1,14 @@
 # Adhd Cursor لإبراز مؤشر الماوس وتحديد سطر القراءة على Mac
 
-يساعدك تطبيق Adhd Cursor على العثور على المؤشر على شاشة كبيرة وتحديد السطر أثناء قراءة المستندات. من شريط قوائم macOS يمكنك اختيار حلقة حول المؤشر أو شريط قراءة أو واحد من عشرة آثار.
+يبرز تطبيق Adhd Cursor مؤشر الماوس وسطر القراءة على Mac. انقر على ✨ في شريط القوائم للوصول إلى الأوضاع الأربعة في لوحة واحدة. حرّك الماوس أو انقر داخل المعاينة المباشرة واضبط المؤثرات بأشرطة التمرير.
 
-<a href="https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg"><img src="assets/download-ar.png" width="187" height="50" alt="تنزيل لنظام Mac"></a>
+**[↓ تنزيل لنظام Mac · DMG 1.5.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg)**
 
-[DMG 1.4.0](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg) · macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.4.0/AdhdCursor-1.4.0-universal.dmg.sha256)
+macOS 13+ · Apple silicon / Intel · [SHA-256](https://github.com/limonocode/adhd-cursor/releases/download/v1.5.0/AdhdCursor-1.5.0-universal.dmg.sha256)
 
 [English](README.md) · [简体中文](README.zh-Hans.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · **العربية** · [Français](README.fr.md) · [বাংলা](README.bn.md) · [Português](README.pt.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Русский](README.ru.md)
 
-افتح ملف DMG واسحب Adhd Cursor إلى مجلد التطبيقات. يحمل التطبيق توقيعًا محليًا ولم يحصل على توثيق Apple.
+أغلق الإصدار السابق قبل التحديث. افتح ملف DMG واسحب Adhd Cursor إلى مجلد التطبيقات. يحمل التطبيق توقيعًا محليًا ولم يحصل على توثيق Apple.
 
 ## كيف أتابع السطر في ملف PDF؟
 
@@ -20,8 +20,8 @@
 
 ## كيف أقلل الحركة؟
 
-اختر **إيقاف مؤقت** لإخفاء جميع المؤثرات. للقراءة بسطوع ثابت عطّل السطوع التكيفي واختر **إيقاف** لاستجابة النقر.
+انقر بزر الماوس الأيمن على ✨ أو اضغط على مفتاح Control أثناء النقر لإيقاف كل المؤثرات مؤقتًا. كرّر الخطوة لاستعادة الوضع السابق. يمكنك أيضًا اختيار **إيقاف جميع المؤثرات** في اللوحة. يستمر الإيقاف بعد إعادة التشغيل.
 
 ## اللغة والتوافق
 
-افتح **الإعدادات…** من رمز ✨ واختر اللغة من قائمة الكرة الأرضية. يتغير العرض فورًا. يعمل التطبيق على أجهزة Mac بمعالجات Apple silicon أو Intel مع macOS 13 أو أحدث. لا يحفظ مواقع المؤشر أو سجل النقرات.
+اختر اللغة من قائمة الكرة الأرضية أسفل اللوحة. يتغير العرض فورًا. يعمل التطبيق على أجهزة Mac بمعالجات Apple silicon أو Intel مع macOS 13 أو أحدث. لا يحفظ مواقع المؤشر أو سجل النقرات.
